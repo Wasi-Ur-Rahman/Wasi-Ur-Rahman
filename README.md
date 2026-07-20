@@ -9,7 +9,6 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wasi-ur-rahman-2686a5183/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1B2A?style=for-the-badge&logo=vercel&logoColor=white)](https://wasi-ur-rahman.com)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wasiurrahaman247@gmail.com)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Wasi_Ur)
 
@@ -103,9 +102,8 @@ Open-source, progressively-structured guide to backend engineering and large-sca
 |---|---|---|
 | [Codeforces](https://codeforces.com/profile/Wasi_Ur) | `Wasi_Ur` | Max rating **1641 (Expert)** · 2,155 problems solved across 268 contests |
 | [CodeChef](https://www.codechef.com/users/wasi_567) | `wasi_567` | Max rating **1817** |
-| LeetCode | — | **Knight** badge · 517 problems solved |
-| HackerRank | — | **5-star Gold** badge |
-| ICPC | — | Asia Dhaka Regional (2x) · Rank 79 in 2023 · Champion, RMSTU Tech Fest 2022 |
+| [LeetCode](https://leetcode.com/u/Wasi_Ur/) | `Wasi_Ur` | **Knight** badge · 740 problems solved |
+| [ICPC](https://icpc.global/ICPCID/CKNHV5J6VI0T) | `Wasi Ur Rahman` | Asia Dhaka Regional (2x) · Rank 79 in 2023 · Champion, RMSTU Tech Fest 2022 |
 
 <br/>
 
@@ -113,16 +111,13 @@ Open-source, progressively-structured guide to backend engineering and large-sca
 
 **B.Sc. in Computer Science and Engineering**
 
-Rangamati Science and Technology University · Sept 2018 – May 2025 · GPA 3.70/4.00
+Rangamati Science and Technology University 
+· Sept 2018 – May 2025 
+· GPA 3.70/4.00
 
 <br/>
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Wasi-Ur-Rahman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wasi-Ur-Rahman&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Wasi-Ur-Rahman&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
